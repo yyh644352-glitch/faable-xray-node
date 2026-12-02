@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"0.0.0.0","port":8080,"protocol":"vless","settings":{"clients":[{"id":"c5d47353-1c18-47c5-9e1b-0cd848beae6d"}],"decryption":"none"},"streamSettings":{"network":"ws","wsSettings":{"path":"/ws-14f03e40"}}}],"log":{"loglevel":"warning"},"outbounds":[{"protocol":"freedom"}]}

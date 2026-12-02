@@ -1,0 +1,1 @@
+{"description":"Xray VLESS+WS node wrapper for Faable free tier","engines":{"node":">=20"},"main":"server.js","name":"faable-xray-node","scripts":{"start":"node server.js"},"version":"1.0.0"}
